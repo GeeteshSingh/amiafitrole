@@ -1,0 +1,617 @@
+On branch main
+Your branch is up to date with 'origin/main'.
+
+Changes to be committed:
+  (use "git restore --staged <file>..." to unstage)
+	new file:   ../the-food-station/.gitignore
+	new file:   ../the-food-station/.idea/.gitignore
+	new file:   ../the-food-station/.idea/inspectionProfiles/Project_Default.xml
+	new file:   ../the-food-station/.idea/modules.xml
+	new file:   ../the-food-station/.idea/the-food-station.iml
+	new file:   ../the-food-station/README.md
+	new file:   ../the-food-station/package-lock.json
+	new file:   ../the-food-station/package.json
+	new file:   ../the-food-station/public/favicon.ico
+	new file:   ../the-food-station/public/index.html
+	new file:   ../the-food-station/public/logo192.png
+	new file:   ../the-food-station/public/logo512.png
+	new file:   ../the-food-station/public/manifest.json
+	new file:   ../the-food-station/public/robots.txt
+	new file:   ../the-food-station/public/tfslogo.jpeg
+	new file:   ../the-food-station/qodana.yaml
+	new file:   ../the-food-station/src/App.css
+	new file:   ../the-food-station/src/App.js
+	new file:   ../the-food-station/src/App.test.js
+	new file:   ../the-food-station/src/CafeMenu.js
+	new file:   ../the-food-station/src/index.css
+	new file:   ../the-food-station/src/index.js
+	new file:   ../the-food-station/src/logo.svg
+	new file:   ../the-food-station/src/reportWebVitals.js
+	new file:   ../the-food-station/src/setupTests.js
+	new file:   ../the-food-station/src/tfslogo.jpeg
+
+Changes not staged for commit:
+  (use "git add <file>..." to update what will be committed)
+  (use "git restore <file>..." to discard changes in working directory)
+	modified:   ../the-food-station/package-lock.json
+	modified:   ../the-food-station/package.json
+	modified:   ../the-food-station/public/index.html
+	modified:   ../the-food-station/src/App.css
+	modified:   ../the-food-station/src/CafeMenu.js
+
+Untracked files:
+  (use "git add <file>..." to include in what will be committed)
+	../../.BrowserLock/
+	../../.CFUserTextEncoding
+	../../.DS_Store
+	../../.android/
+	../../.antigravity/
+	../../.bash_history
+	../../.bashrc
+	../../.cache/
+	../../.cagent/
+	../../.cocoapods/
+	../../.codegpt/
+	../../.config/
+	../../.docker/
+	../../.eclipse/
+	../../.expo/
+	../../.gem/
+	../../.gemini/
+	../../.gitconfig
+	../../.gradle/
+	../../.idlerc/
+	../../.ivy2.5.2/
+	../../.kube/
+	../../.lesshst
+	../../.local/
+	../../.m2/
+	../../.node/
+	../../.npm/
+	../../.nvm/
+	../../.ollama/
+	../../.p2/
+	../../.python_history
+	../../.ssh/
+	../../.streamlit/
+	../../.swiftpm/
+	../../.tabnine/
+	../../.viminfo
+	../../.vscode/
+	../../.wdm/
+	../../.yarn/
+	../../.yarnrc
+	../../.zcompdump
+	../../.zprofile
+	../../.zprofile.bak
+	../../.zprofile.pysave
+	../../.zsh_history
+	../../.zsh_sessions/
+	../../.zshrc
+	../../Applications/
+	../../Desktop/
+	../../Documents/
+	../../Downloads/#2177 Geetesh Singh.docx
+	../../Downloads/#2177 Geetesh Singh.pdf
+	../../Downloads/(1) WhatsApp Business_files/
+	../../Downloads/.DS_Store
+	../../Downloads/.localized
+	../../Downloads/0001.jpg
+	../../Downloads/01 Call-Center-Dataset.xlsx
+	../../Downloads/0590E853-8492-45E2-A542-F7C582E3FA66.jpeg
+	../../Downloads/0590E853-8492-45E2-A542-F7C582E3FA66.png
+	../../Downloads/072325_Packaging plop.pdf
+	../../Downloads/1002948976_Geetesh Singh.pdf
+	../../Downloads/10th sheet.png
+	../../Downloads/12th marksheet.png
+	../../Downloads/1729243596021.JPG
+	../../Downloads/1755800264423.md
+	../../Downloads/2009.pdf
+	../../Downloads/20181888_Geetesh Singh_2021-2022_Q1.pdf
+	../../Downloads/2021_09_04 10_30 AM Office Lens.pdf
+	../../Downloads/23009567.pdf
+	../../Downloads/23009567CAT.pdf
+	../../Downloads/24236226 (1).pdf
+	../../Downloads/24236226.pdf
+	../../Downloads/25328547583_undefined_policy.pdf
+	../../Downloads/26390370-84aa-11f0-b3f0-42010a140019_Header.pdf
+	../../Downloads/296844323_5270573676383409_514512256849592799_n.mp4
+	../../Downloads/502273516_bfqxxxxx3r_A1.pdf
+	../../Downloads/50eR2PYEWNht6CbW.mp4
+	../../Downloads/5BNMPLFB4B 2.txt
+	../../Downloads/5BNMPLFB4B.txt
+	../../Downloads/5BNMPLFB4B.zip
+	../../Downloads/5_6073631283269864862.pdf
+	../../Downloads/6 flavors.xlsx
+	../../Downloads/60A576485F9592469DACBE0D07108225.jpg
+	../../Downloads/7PC_0283760_248199800562_0101.pdf
+	../../Downloads/8537736829.pdf
+	../../Downloads/ACK455714150260725.pdf
+	../../Downloads/AI Associates Examps Dumps.pdf
+	../../Downloads/AI set.pdf
+	../../Downloads/AIR_CANCELLATION_INVOICE_M06AI26I12575526.pdf
+	../../Downloads/AISet3.pdf
+	../../Downloads/AWS Data Engineer_JD.docx
+	../../Downloads/AXISMB_29-08-2025 22:08:43.pdf
+	../../Downloads/Account Sales Data for Analysis for Task 3.xlsx
+	../../Downloads/Account Sales Data for Analysis.pdf
+	../../Downloads/Account Sales Data for Analysis.xlsx
+	../../Downloads/Acct Statement_XX7799_16072025.pdf
+	../../Downloads/Acct_Statement_XXXXXXXX7799_21122025.pdf
+	../../Downloads/Acknowledgement_Receipt_JI25AI1385.pdf
+	../../Downloads/Admit Card - SNAP 2023.pdf
+	../../Downloads/Admit Card.pdf
+	../../Downloads/Adobe Scan 14 Aug 2025.pdf
+	../../Downloads/Adobe Scan 23-Mar-2023 .pdf
+	../../Downloads/Agar Zindagi me kuch bada karna chata hai too kal 09_30 baje yaha pahuch jana.mp4
+	../../Downloads/Ali/
+	../../Downloads/All star team.jpeg
+	../../Downloads/Allinone.pdf
+	../../Downloads/AndroidFileTransfer.dmg
+	../../Downloads/Annex_24_2074_5754292.pdf
+	../../Downloads/App.zip
+	../../Downloads/Application_form_JI25AI1385.pdf
+	../../Downloads/Auto Job Apply - Sheets + Drive + Email (placeholder).json
+	../../Downloads/BNUPS8465F-2022.txt
+	../../Downloads/BNUPS8465F-2022.zip
+	../../Downloads/BNUPS8465F-2023 (1).pdf
+	../../Downloads/BNUPS8465F-2023.pdf
+	../../Downloads/BNUPS8465F-2024.pdf
+	../../Downloads/BNUPS8465F_upload_2024-25_22-07-2024-21-20.json
+	../../Downloads/BOOKING_INVOICE_M06AI26I10770063.pdf
+	../../Downloads/BaggageTag.pdf
+	../../Downloads/Bank-Accounts-Information-form-Mandate-Form.docx
+	../../Downloads/Bank-Accounts-Information-form-Mandate-Form.pdf
+	../../Downloads/Basic_LinkedInDataExport_05-21-2023.zip
+	../../Downloads/Blocked_2024-10-19_18-13-15_u6NTICYvWq35.txt
+	../../Downloads/Blue and White Architect LinkedIn Banner.png
+	../../Downloads/BoardingPass.pdf
+	../../Downloads/Boarding_Pass(IDR-SHJ).pdf
+	../../Downloads/Booking Confirmation Voucher.pdf
+	../../Downloads/Boost LinkedIn - 3. Prospect Engagement And Invite.json
+	../../Downloads/CASE STUDY OF SB-3.pdf
+	../../Downloads/CAT 2019 Slot 1 by Cracku.pdf
+	../../Downloads/CAT 2019 Slot 2 by Cracku.pdf
+	../../Downloads/CAT 2022 Question Paper (Slot 1) by Cracku.pdf
+	../../Downloads/CAT 2024.pdf
+	../../Downloads/CAT-Logical-Reasoning-Questions-and-Answer.pdf
+	../../Downloads/CDEEE22E7B02FA827F44C90A18B47C8C.jpg
+	../../Downloads/CH_BalanceCertificate_155416152 2.pdf
+	../../Downloads/CH_BalanceCertificate_155416152.pdf
+	../../Downloads/CV.pdf
+	../../Downloads/Cancelled check.pdf
+	../../Downloads/CapCut_7585256566560178190_installer.dmg
+	../../Downloads/Cert4346680_AIAssociate_20240422.pdf
+	../../Downloads/CertificateOfCompletion_MySQL for Data Engineering.pdf
+	../../Downloads/CertificateOfCompletion_SQL for Data Analysis.pdf
+	../../Downloads/Chinmay_Sanjay Choudhari_Resume_17-05-2022-18-41-06.pdf
+	../../Downloads/Cleaned Dataset.xlsx
+	../../Downloads/CocktailBombs-Besprit.pdf
+	../../Downloads/Content.csv
+	../../Downloads/Copy of Copy of Havard Resume Template .pdf
+	../../Downloads/CoverLetter.pdf
+	../../Downloads/CoverLetter_Geetesh.docx
+	../../Downloads/Covid 19 analysis by gender (1).ipynb
+	"../../Downloads/DALL\302\267E 2025-03-31 19.08.37 - A young man with short black hair and a warm smile sitting at a beautifully set table in a cozy, softly lit restaurant, depicted in a Studio Ghibli an.webp"
+	../../Downloads/DATA_ENGINEERING_TASK.docx
+	../../Downloads/DevOps Engineer Assignment.pdf
+	../../Downloads/EAadhaar_0515458350189220250411115912_0210202514205.pdf
+	../../Downloads/ES4V5CS089.zip
+	../../Downloads/ES4V5CS089/
+	../../Downloads/ETicket_NF2HQPB4NS3UE2H85014.pdf
+	../../Downloads/End-User.pdf
+	../../Downloads/Ex_Files_Data_Analysis_Investigate_SQL_2025.zip
+	../../Downloads/Ex_Files_Data_Analysis_Investigate_SQL_2025/
+	../../Downloads/GOLDENSTARS ENTERPRISES BROCHURE (1).pdf
+	../../Downloads/GeetesResume.pdf
+	../../Downloads/Geetesh Singh _ LinkedIn.htm
+	../../Downloads/Geetesh Singh re.pdf
+	../../Downloads/Geetesh Singh_Data Engineer - ETL.pdf
+	../../Downloads/Geetesh resume.pdf
+	../../Downloads/GeeteshL2.pdf
+	../../Downloads/GeeteshResume.docx
+	../../Downloads/GeeteshResume.pdf
+	"../../Downloads/GeeteshRe\303\237ume.pdf"
+	../../Downloads/GeeteshSingh_DBA.pdf
+	../../Downloads/Geetesh_AWS_DE_resume .pdf
+	../../Downloads/Geetesh_DE_resume.pdf
+	../../Downloads/Geetesh_Harvard_Style_Resume.docx
+	../../Downloads/Geetesh_Resume.pdf
+	../../Downloads/Geetesh_Resumeilove.docx
+	../../Downloads/Geetesh_Singh_DBA_Optimized_Resume.docx
+	../../Downloads/Geetesh_Singh_Resume.pdf
+	../../Downloads/Geetesh_Singh_Resume_14-11-2023-01-09-51.pdf
+	../../Downloads/Geetesh_resume.docx
+	../../Downloads/Geetesh_resumeH.pdf
+	../../Downloads/Geetesh_resumeHavardtemp.pdf
+	../../Downloads/Geeteshmedicine.pdf
+	../../Downloads/Geeteshprescription.pdf
+	../../Downloads/Gemini_Generated_Image_c1jpnvc1jpnvc1jp.png
+	../../Downloads/GrowthDayEnterpriseUI-dev.zip
+	../../Downloads/HADLE_VENTUREs-BLACK02.png
+	../../Downloads/HADLE_VENTUREs-BLACK02_1751543141.cdr
+	../../Downloads/HPSML13258400000010039_new.pdf
+	../../Downloads/HQSC_letter-Appx_A.pdf
+	../../Downloads/Harvard_Final_Geetesh.docx
+	../../Downloads/HealthID-42-2034-2264-4674.png
+	../../Downloads/Hotpot.png
+	../../Downloads/IB ACIO-II_Exe 2023.pdf
+	../../Downloads/IBACIO.pdf
+	../../Downloads/IETPS7619L_upload_2025-266-16-2025--1-52-33-PM.json
+	../../Downloads/IMG-20210822-WA0082.jpg
+	../../Downloads/IMG20211103200929.jpeg
+	../../Downloads/IMG20230516125014.heic
+	../../Downloads/IMG20230715201226.heic
+	../../Downloads/IMG20230715201231.heic
+	../../Downloads/IMG20240416213654.heic
+	../../Downloads/IMG20240416213702.heic
+	../../Downloads/IMG20251219154612.heic
+	../../Downloads/IMG_20221008_170629330_HDR.jpg
+	../../Downloads/IMG_2023-07-12-08-10-41-523.jpg
+	../../Downloads/IMG_2023-08-15-07-47-07-183.jpg
+	../../Downloads/IMG_2260.jpeg
+	../../Downloads/IMG_4174.MOV
+	../../Downloads/IMG_4222.heic
+	../../Downloads/IMG_4222.jpg
+	../../Downloads/IMG_5122.jpg
+	../../Downloads/IMG_5123.jpg
+	../../Downloads/IMG_5853.jpeg
+	../../Downloads/IMG_5865.jpeg
+	../../Downloads/IMG_6886.HEIC
+	../../Downloads/IMG_6886.jpg
+	../../Downloads/IMG_8910-removebg-preview.jpg
+	../../Downloads/IMG_8910.JPG
+	../../Downloads/IMG_8911-removebg-preview.jpg
+	../../Downloads/IMG_8911.JPG
+	../../Downloads/Illustration-qcvzajbr153ex.pdf
+	../../Downloads/Ishq-Jalakar-Mp3-Song-by-Irshad-Kamil(PagalWorldi.com.co).mp3
+	../../Downloads/Itinerary (1).pdf
+	../../Downloads/Itinerary (2).pdf
+	../../Downloads/Itinerary copy.pdf
+	../../Downloads/Itinerary.pdf
+	../../Downloads/JD_Software Engineer - Engineering Support.pdf
+	../../Downloads/Jio Institute/
+	../../Downloads/Justplop MasterSheet - Flavours List.pdf
+	../../Downloads/Khempal Singh ITR.pdf
+	../../Downloads/LATEST_RELEASE_133
+	../../Downloads/LLM Video v2.mp4
+	../../Downloads/LicenseDynamicPrint.pdf
+	"../../Downloads/Looking to grow your career or hire top talent in the UAE \360\237\214\237These  Recruitment companies are mak.mp4"
+	../../Downloads/MBA/
+	../../Downloads/MOCK_DATA.sql
+	../../Downloads/MUMMY PASSPORT/
+	../../Downloads/Mercedes interview.pdf
+	../../Downloads/Myresume.docx
+	../../Downloads/Myresume.pdf
+	../../Downloads/NAUKRI_GEETESH_SINGH.pdf
+	../../Downloads/Nakul Parulekar Resume (1).pdf
+	../../Downloads/Nashiruddin-Resume-1.pdf
+	../../Downloads/NetflixViewingHistory.csv
+	../../Downloads/New Application Form 1.docx
+	../../Downloads/New Delhi Marathon 26_NDM26-011190_invoice.pdf
+	../../Downloads/NewApplicationForm1.pdf
+	../../Downloads/Online Test.pdf
+	../../Downloads/OpenCat-2.54.0.1407.dmg
+	../../Downloads/PAPA ITR.pdf
+	../../Downloads/PLOP-whiteoutline.png
+	../../Downloads/PaNCR.pdf
+	../../Downloads/Packaging plop_perforatted.pdf
+	../../Downloads/Payment Acknowledgment.pdf
+	../../Downloads/Pdf_870101030220724.pdf
+	"../../Downloads/Photo on 29-11-25 at 1.45\342\200\257AM #2.jpg"
+	../../Downloads/Photos-001 (1).zip
+	../../Downloads/Photos-001 2/
+	../../Downloads/Photos-001.zip
+	../../Downloads/Photos-001/
+	../../Downloads/Photos.zip
+	../../Downloads/Policy.pdf
+	../../Downloads/Postman Agent.app/
+	../../Downloads/Postman.app/
+	../../Downloads/PowerPoint presentation.pptx
+	../../Downloads/Prajkta Rajendra Bhandarwar_9287859 (1).pdf
+	../../Downloads/Prajkta_Bhandarwar.pdf
+	../../Downloads/Preet Patel Amazon Resume .pdf
+	../../Downloads/Professional_portrait_with_navy_shirt,_tie,_and_smooth_complexion.jpeg
+	../../Downloads/Professional_portrait_with_navy_shirt,_tie,_and_smooth_complexion.png
+	"../../Downloads/Profil\303\251.heic"
+	../../Downloads/Property Rules and Policies.pdf
+	../../Downloads/ProtonVPN_mac_v6.1.0.dmg
+	../../Downloads/Python-and-Spark-for-Big-Data-master.zip
+	../../Downloads/Python-and-Spark-for-Big-Data-master/
+	../../Downloads/RB_of_Text2Sql__JD_.docx
+	../../Downloads/ReactionTypes.csv
+	../../Downloads/Reactions.csv
+	../../Downloads/Reference letter 20181888_044020230917.pdf
+	../../Downloads/RelievingLetter_20181888.pdf
+	../../Downloads/Report.pdf
+	../../Downloads/Reprint_881035334045123.pdf
+	../../Downloads/Resume Spring test.pdf
+	../../Downloads/Resume netjava.docx
+	../../Downloads/Resume-GEETESH-SINGH-Career.pdf
+	../../Downloads/Resume-Geetesh-Singh.pdf
+	../../Downloads/Resumek.pdf
+	"../../Downloads/Re\305\233umeGeetesh.docx"
+	../../Downloads/Salesforce.Certified-AI-Associate.by_.Dray_.33q.pdf
+	../../Downloads/Saurav_Gupta_Resume.pdf
+	../../Downloads/Screenshot_2025-11-10-19-48-03-55_f73b71075b1de7323614b647fe394240.jpg
+	../../Downloads/Seed Funding Pitch Deck Questionnaire.docx.pdf
+	../../Downloads/Set1-2.pdf
+	../../Downloads/Spamming and carding full coursse.zip
+	../../Downloads/SpotifyInstaller.zip
+	../../Downloads/Suman Maity_Updated-New_Resume_NOV-1-rediff.pdf
+	../../Downloads/Sun May 07 2023134236.pdf
+	../../Downloads/TA_CONTRACT_1746440803751.pdf
+	../../Downloads/TEST_data.xlsx
+	../../Downloads/TFSCode.png
+	../../Downloads/Task 2 - ModelAnswerFullDataset.csv
+	../../Downloads/Ticket - Abibus.pdf
+	../../Downloads/Trips_Flight_DownloadETicket.pdf
+	../../Downloads/Updation_of_Mobile_No.docx
+	../../Downloads/Updation_of_Mobile_No.pdf
+	../../Downloads/Vaccinations-Database-DDL.sql
+	../../Downloads/Vaccinations-Database-Sample-Data.sql
+	../../Downloads/Vintage Offset Catalogue.pdf
+	../../Downloads/WhatsApp Image 2022-09-15 at 12.20.13 AM.jpeg
+	../../Downloads/WhatsApp Image 2023-01-03 at 12.08.30 PM (1).jpeg
+	../../Downloads/WhatsApp Image 2023-01-03 at 12.08.30 PM.jpeg
+	../../Downloads/WhatsApp Image 2023-01-03 at 12.08.31 PM.jpeg
+	../../Downloads/WhatsApp Image 2023-01-03 at 12.08.32 PM.jpeg
+	../../Downloads/WhatsApp Image 2023-01-04 at 7.08.25 PM.jpeg
+	../../Downloads/WhatsApp Image 2023-03-05 at 7.26.47 PM.jpeg
+	../../Downloads/WhatsApp Image 2023-09-04 at 4.20.20 PM.jpeg
+	../../Downloads/WhatsApp Image 2023-09-04 at 4.20.28 PM (1).jpeg
+	../../Downloads/WhatsApp Image 2023-09-04 at 4.20.28 PM (2).jpeg
+	../../Downloads/WhatsApp Image 2023-09-04 at 4.20.28 PM.jpeg
+	../../Downloads/WhatsApp Image 2023-09-04 at 4.20.29 PM.jpeg
+	../../Downloads/WhatsApp Image 2023-09-04 at 4.31.02 PM.jpeg
+	../../Downloads/WhatsApp Image 2023-09-04 at 4.31.03 PM.jpeg
+	../../Downloads/WhatsApp Image 2023-09-04 at 4.31.04 PM.jpeg
+	../../Downloads/WhatsApp Image 2023-09-04 at 4.31.05 PM (1).jpeg
+	../../Downloads/WhatsApp Image 2023-09-04 at 4.31.05 PM.jpeg
+	../../Downloads/WhatsApp Image 2024-04-18 at 19.56.17.jpeg
+	../../Downloads/WhatsApp Image 2024-07-23 at 21.27.37.jpeg
+	../../Downloads/WhatsApp Image 2025-01-30 at 14.39.49.jpeg
+	../../Downloads/WhatsApp Image 2025-06-01 at 11.35.07.jpeg
+	../../Downloads/WhatsApp Image 2025-06-18 at 12.29.45.jpeg
+	../../Downloads/WhatsApp Image 2025-06-18 at 12.30.01.jpeg
+	../../Downloads/WhatsApp Image 2025-06-18 at 12.30.35.jpeg
+	../../Downloads/WhatsApp Image 2025-07-03 at 12.34.04.jpeg
+	../../Downloads/WhatsApp Image 2025-07-03 at 12.34.05.jpeg
+	../../Downloads/WhatsApp Image 2025-07-09 at 14.00.18.jpeg
+	../../Downloads/WhatsApp Image 2025-07-14 at 15.33.50.jpeg
+	../../Downloads/WhatsApp Image 2025-08-16 at 12.22.32 (1).jpeg
+	../../Downloads/WhatsApp Image 2025-08-16 at 12.22.32.jpeg
+	../../Downloads/WhatsApp Image 2025-08-16 at 12.22.33 (1).jpeg
+	../../Downloads/WhatsApp Image 2025-08-16 at 12.22.33.jpeg
+	../../Downloads/WhatsApp Image 2025-08-18 at 20.12.35.jpeg
+	../../Downloads/WhatsApp Image 2025-09-09 at 12.59.03.jpeg
+	../../Downloads/WhatsApp Image 2025-11-13 at 03.02.38.jpeg
+	../../Downloads/WhatsApp Video 2025-01-19 at 21.04.41.mp4
+	../../Downloads/WhatsApp Video 2025-01-21 at 01.48.30.mp4
+	../../Downloads/WhatsApp Video 2025-12-20 at 2.44.20 PM.mp4
+	../../Downloads/WhatsApp Video 2025-12-20 at 2.47.54 PM.mp4
+	../../Downloads/WhatsApp Video 2025-12-20 at 2.54.13 PM.mp4
+	../../Downloads/YourForm16_2022.pdf
+	../../Downloads/_Mercer_Mettl__Sample_pdf_Sample_Assessment_for_Jio_AI__DS_.pdf
+	../../Downloads/aadhar doc.pdf
+	../../Downloads/aadhar.pdf
+	../../Downloads/aavesham_last_dance.mp3
+	../../Downloads/accentureforage/
+	../../Downloads/add.kml
+	../../Downloads/address.kml
+	../../Downloads/aman/
+	../../Downloads/applicationForm_18605492.pdf
+	../../Downloads/applications cover letters/
+	../../Downloads/ats resume.pdf
+	../../Downloads/auto-apply-smtp.json
+	../../Downloads/auto-apply-smtp2.json
+	../../Downloads/aws/
+	../../Downloads/bal.enc
+	../../Downloads/banner (1).png
+	../../Downloads/banner.png
+	../../Downloads/batman.png
+	../../Downloads/bill.pdf
+	../../Downloads/blr.pdf
+	../../Downloads/board marksheet.pdf
+	../../Downloads/bookmarks_14_07_2024.html
+	../../Downloads/boxlayout.jpeg
+	../../Downloads/cdn.digialm.com__per_g01_pub_756_touchstone_AssessmentQPHTMLMode1__CAT231_CAT231S1D3940_17013466262319054_23009567_CAT231S1D3940E1.html.pdf
+	../../Downloads/cdr.cdr
+	../../Downloads/certs/
+	../../Downloads/chromedriver-mac-arm64.zip
+	../../Downloads/chromedriver-mac-arm64/
+	../../Downloads/clmintlic-2025072512521559.pdf
+	../../Downloads/co1.webp
+	../../Downloads/cocktail-bomb-1000x1000.webp
+	../../Downloads/corrigendum PPOs.pdf
+	../../Downloads/crazy-frog-117.m4r
+	../../Downloads/cv12604741_file.docx
+	../../Downloads/daihlmer/
+	../../Downloads/deaths till 2023 (1).csv
+	../../Downloads/deaths_till_2023.csv
+	../../Downloads/decslip.pdf
+	../../Downloads/del to idr.pdf
+	../../Downloads/discharge doc.pdf
+	../../Downloads/discord_backup_codes.txt
+	../../Downloads/documnetsdateofbirthdischargebookdependentcertif.zip
+	../../Downloads/documnetsdateofbirthdischargebookdependentcertif/
+	../../Downloads/drive-download-20230906T200830Z-001.zip
+	../../Downloads/duba/
+	../../Downloads/e-Nomination.pdf
+	../../Downloads/epfo.pdf
+	../../Downloads/etsy/
+	../../Downloads/export_data_analysis.xlsx
+	../../Downloads/fms form.pdf
+	../../Downloads/food flavours/
+	../../Downloads/frnt.pdf
+	../../Downloads/frnt_compressed.pdf
+	../../Downloads/front pss.jpg
+	../../Downloads/front pss.png
+	../../Downloads/geetesh (1).pdf
+	../../Downloads/geetesh (2).pdf
+	../../Downloads/geetesh (3).pdf
+	../../Downloads/geetesh back psspt.jpg
+	../../Downloads/geetesh back psspt.png
+	../../Downloads/geetesh-singh-certificate.pdf
+	../../Downloads/geeteshppt.pdf
+	../../Downloads/geeteshresumee.pdf
+	../../Downloads/geeteshsinghlaTex.pdf
+	../../Downloads/github-practical-actions-4412872-01_02b.zip
+	../../Downloads/github-practical-actions-4412872-01_02b/
+	../../Downloads/icsi .pdf
+	../../Downloads/idr to del.pdf
+	../../Downloads/ilovepdf_merged.pdf
+	../../Downloads/ilovepdf_unlocked.zip
+	../../Downloads/ilovepdf_unlocked/
+	../../Downloads/imp/
+	../../Downloads/in.gov.abc-ABCID-931396984929.pdf
+	../../Downloads/invoice.pdf
+	../../Downloads/joshua-sortino-LqKhnDzSF-8-unsplash.jpg
+	../../Downloads/justplop/
+	../../Downloads/kryterion-test-candidate-guidelines-for-online-proctored-exams-countdown-to-success.mp4
+	../../Downloads/linkpost.json
+	../../Downloads/logs-geeteshsingh-wrappped-main-streamlit_app.py-2026-01-02T02_57_38.294Z.txt
+	../../Downloads/lowsizepro.jpg
+	../../Downloads/mPassbook_SB-500101011048609_1693380394960.pdf
+	../../Downloads/me.png
+	../../Downloads/milestone1.zip
+	../../Downloads/milestone1/
+	../../Downloads/mskedaadhar.pdf
+	../../Downloads/mummy.jpeg
+	../../Downloads/mummy/
+	../../Downloads/myactivity.csv
+	../../Downloads/mydata.csv
+	../../Downloads/mypicture.jpg
+	../../Downloads/n8n-automation-479514-5e3e72da12a3.json
+	../../Downloads/n8ns/
+	../../Downloads/nairpass.pdf
+	../../Downloads/nano_banana_removed.png
+	../../Downloads/naukri report.pdf
+	../../Downloads/naukri.json
+	../../Downloads/nba.csv
+	../../Downloads/new certs/
+	../../Downloads/newProfile.JPG
+	../../Downloads/no.pdf
+	../../Downloads/no_banker_list_merged.pdf
+	../../Downloads/notoray affidavit.pdf
+	../../Downloads/old cat.pdf
+	../../Downloads/opportunity_history.csv
+	../../Downloads/papa contacts.csv
+	../../Downloads/passbook.pdf
+	../../Downloads/passport.pdf
+	../../Downloads/pexels-pixabay-33263.jpeg
+	../../Downloads/plop intro.mp4
+	../../Downloads/portfolio-main.zip
+	../../Downloads/prof.jpeg
+	../../Downloads/profile-pic.png
+	../../Downloads/profile.jpeg
+	../../Downloads/recipyfinder.png
+	../../Downloads/resume.pdf
+	../../Downloads/resumed.pdf
+	../../Downloads/retro-select-236670.mp3
+	../../Downloads/revam-wanda.png
+	../../Downloads/revised_Resume.docx
+	../../Downloads/revised_Resume.pdf
+	../../Downloads/scrap.json
+	../../Downloads/screening_U2ZFMZKM.screening
+	../../Downloads/search.jpg
+	../../Downloads/shallowbox-6.5x4x2_inch___79fpsz42.svg
+	../../Downloads/sig.jpeg
+	../../Downloads/sigg.jpg
+	../../Downloads/slipsalar.pdf
+	../../Downloads/slot-machine-reels-sound-30276.mp3
+	../../Downloads/sonograph/
+	../../Downloads/spark udemy.pdf
+	../../Downloads/spinwheeldestiny/
+	../../Downloads/sql_intermediate certificate.pdf
+	../../Downloads/statements/
+	../../Downloads/stays/
+	../../Downloads/steam.dmg
+	../../Downloads/stories/
+	../../Downloads/tata/
+	../../Downloads/test.flac
+	../../Downloads/test.pdf
+	../../Downloads/text-443E-A4E7-25-0.txt
+	../../Downloads/tfs.png
+	../../Downloads/tfslogo.jpeg
+	../../Downloads/tinywow_0001_24265846.pdf
+	../../Downloads/tinywow_mypicture_24265647.jpg
+	../../Downloads/track claim request (1).pdf
+	../../Downloads/track claim request.pdf
+	../../Downloads/train-2436172157.pdf
+	../../Downloads/train-2716863739.pdf
+	../../Downloads/trophy.jpg
+	../../Downloads/uTorrentWeb.dmg
+	../../Downloads/udemy pyspark.pdf
+	../../Downloads/ug degree.png
+	../../Downloads/ug marksheet total.jpg
+	../../Downloads/vaibhav_resume_220409_061122.pdf
+	../../Downloads/videoplayback.mp4
+	../../Downloads/vietnam/
+	../../Downloads/vietnam_trip_pins.csv
+	../../Downloads/wa status.jpg
+	../../Downloads/wanda-bg.png
+	../../Downloads/wanda-removebg-preview.png
+	../../Downloads/wanda.jpeg
+	../../Downloads/watch-history.html
+	../../Downloads/wipro/
+	../../Downloads/work reference.jpeg
+	../../Downloads/work/
+	../../Downloads/ytlogo.png
+	../../Downloads/zapsplat_nature_ambience_rainforest_australia_small_waterfall_close_insects_day.mp3
+	../../IdeaProjects/
+	../../Library/
+	../../Movies/
+	../../Music/
+	../../Pictures/
+	../../Public/
+	../../PycharmProjects/
+	../.DS_Store
+	../FacebookAuth/
+	../RandomGenerator/
+	../RecipeFinder/
+	../SpotifyTopTracksApp/
+	./
+	../bhandara-finder/
+	../docked/
+	../domain-checker/
+	../driverz/
+	../geeteshportfolio/
+	../github-actions-demo-project/
+	../learnts/
+	../my-app/
+	../myportfolio/
+	../personalsite/
+	../prazect.html
+	../spin-battle/
+	../spin-fate/
+	../the-food-station/.idea/material_theme_project_new.xml
+	../the-food-station/.idea/vcs.xml
+	../the-food-station/src/garbage
+	../../chromedriver-mac-arm64.zip
+	../../dyad-apps/
+	../../eclipse-workspace/
+	../../eclipse/
+	../../generate_data.py
+	../../jcef_1300.log
+	../../jcef_14423.log
+	../../jcef_15946.log
+	../../jcef_17854.log
+	../../jcef_1871.log
+	../../jcef_21556.log
+	../../jcef_27423.log
+	../../jcef_36732.log
+	../../jcef_52798.log
+	../../jcef_53102.log
+	../../jcef_56697.log
+	../../jcef_57576.log
+	../../jcef_57852.log
+	../../jcef_63383.log
+	../../jcef_667.log
+	../../jcef_68024.log
+	../../jcef_8250.log
+	../../node_modules/
+	../../package.json
+	../../projects/
+	../../yarn.lock
+
